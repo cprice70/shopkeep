@@ -1,0 +1,3 @@
+ALTER TABLE "shipstation_connections" ADD CONSTRAINT "shipstation_connections_api_key_encrypted" CHECK ("shipstation_connections"."api_key" LIKE 'enc:v1:%');--> statement-breakpoint
+ALTER TABLE "shipstation_connections" ADD CONSTRAINT "shipstation_connections_api_secret_encrypted" CHECK ("shipstation_connections"."api_secret" LIKE 'enc:v1:%');--> statement-breakpoint
+ALTER TABLE "shopify_connections" ADD CONSTRAINT "shopify_connections_access_token_encrypted" CHECK ("shopify_connections"."access_token" LIKE 'enc:v1:%');

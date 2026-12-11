@@ -1,0 +1,1 @@
+ALTER TABLE "sync_service_connections" ADD COLUMN "feed_epoch" integer DEFAULT 0 NOT NULL;

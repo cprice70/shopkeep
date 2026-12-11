@@ -1,0 +1,2 @@
+ALTER TABLE "product_channels" ADD COLUMN "external_product_id" text;--> statement-breakpoint
+CREATE INDEX "product_channels_org_channel_external_product_id_idx" ON "product_channels" USING btree ("organization_id","channel","external_product_id");

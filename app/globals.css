@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@import "./ui.css";
+
+:root {
+  --bg: #f4f6f3;
+  --surface: #ffffff;
+  --surface-sunken: #e7ebe6;
+  --neutral-soft: #dfe5e0;
+  --border: #cfd6d1;
+  --border-strong: #6b7872;
+  --rule: #14201b;
+  --ink: #14201b;
+  --ink-muted: #5a6660;
+  --accent: #1d5a48;
+  --accent-hover: #154436;
+  --on-accent: #ffffff;
+  --accent-soft: #dcebe5;
+  --success: #0a6b5a;
+  --success-soft: #def2ed;
+  --warning: #7d5200;
+  --warning-soft: #faedcf;
+  --danger: #c4301c;
+  --danger-fill: #c4301c;
+  --on-danger: #ffffff;
+  --danger-soft: #fde7e5;
+  --mark: #ffdd55;
+  --on-mark: #14201b;
+  --bar: #1d5a48;
+  --bar-ink: #d5e6df;
+  --bar-on: #ffffff;
+  --focus: var(--accent);
+  --scrim: rgba(20, 26, 34, 0.5);
+  --shadow-sm: 0 1px 2px rgba(20, 26, 34, 0.1);
+  --shadow-md: 0 8px 24px rgba(20, 26, 34, 0.16);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --font-sans: var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-barlow), sans-serif;
+  --font-condensed: var(--font-barlow-condensed), var(--font-barlow), sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+  color-scheme: light;
+}
+
+/* Dark colors follow the system setting. The theme-auto class on <html> opts the app in. */
+@media (prefers-color-scheme: dark) {
+  :root.theme-auto {
+    --bg: #1e1f21;
+    --surface: #26272a;
+    --surface-sunken: #141516;
+    --neutral-soft: #333436;
+    --border: #333436;
+    --border-strong: #77787d;
+    --rule: #55565a;
+    --ink: #f1f1ef;
+    --ink-muted: #a3a39e;
+    --accent: #f5b83d;
+    --accent-hover: #ffc95c;
+    --on-accent: #1e1f21;
+    --accent-soft: #3a3020;
+    --success: #6fd3a8;
+    --success-soft: #17302a;
+    --warning: #f5b83d;
+    --warning-soft: #3a3020;
+    --danger: #ff6b6b;
+    --danger-fill: #d13438;
+    --on-danger: #ffffff;
+    --danger-soft: #3b1a1c;
+    --mark: #f5b83d;
+    --on-mark: #1e1f21;
+    --bar: #141516;
+    --bar-ink: #a3a39e;
+    --bar-on: #ffffff;
+    --scrim: rgba(0, 0, 0, 0.6);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.6);
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-neutral-soft: var(--neutral-soft);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-on-danger: var(--on-danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-rule: var(--rule);
+  --color-mark: var(--mark);
+  --color-on-mark: var(--on-mark);
+  --color-danger-fill: var(--danger-fill);
+  --color-bar: var(--bar);
+  --color-bar-ink: var(--bar-ink);
+  --color-bar-on: var(--bar-on);
+  --font-sans: var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-barlow), sans-serif;
+  --font-condensed: var(--font-barlow-condensed), var(--font-barlow), sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 22px;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}

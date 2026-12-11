@@ -1,0 +1,1 @@
+ALTER TABLE "shopify_connections" ADD CONSTRAINT "shopify_connections_refresh_token_encrypted" CHECK ("shopify_connections"."refresh_token" IS NULL OR "shopify_connections"."refresh_token" LIKE 'enc:v1:%');

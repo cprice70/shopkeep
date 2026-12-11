@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/shopify-orders",
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/cron/shipstation-orders",
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/cron/sync-service-feed",
+      "schedule": "15 3 * * *"
+    }
+  ]
+}

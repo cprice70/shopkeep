@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "shopify_connections_shop_domain_unique" ON "shopify_connections" USING btree ("shop_domain");

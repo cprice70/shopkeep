@@ -1,0 +1,160 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1783902987890,
+      "tag": "0000_zippy_jetstream",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1783903800000,
+      "tag": "0001_fix_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1785022707377,
+      "tag": "0002_add_product_channels",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1785023599575,
+      "tag": "0003_drop_product_channel_columns",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1785068158344,
+      "tag": "0004_add_shopify_connections",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1785070174325,
+      "tag": "0005_add_shopify_shop_domain_unique",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1785073393920,
+      "tag": "0006_drop_shopify_webhook_secret",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1785094253135,
+      "tag": "0007_add_shopify_orders",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1788399033957,
+      "tag": "0008_flashy_quentin_quire",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1789350768307,
+      "tag": "0009_add_product_channel_external_product_id",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1789355362159,
+      "tag": "0010_require_encrypted_connection_credentials",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1789380221248,
+      "tag": "0011_add_shopify_expiring_token_columns",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1789380317607,
+      "tag": "0012_require_encrypted_shopify_refresh_token",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1789641702048,
+      "tag": "0013_drop_legacy_user_auth_columns",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1789641711354,
+      "tag": "0014_better_auth_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1790216269005,
+      "tag": "0015_add_sync_service_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1790336934276,
+      "tag": "0016_add_channel_order_owners",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1790458244106,
+      "tag": "0017_add_sync_service_feed_epoch",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1795210376560,
+      "tag": "0018_add_order_line_fulfillment",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1795358517598,
+      "tag": "0019_add_passkeys",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1795361066724,
+      "tag": "0020_add_second_step",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1796182493160,
+      "tag": "0021_add_order_ship_by",
+      "breakpoints": true
+    }
+  ]
+}

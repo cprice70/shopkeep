@@ -1,0 +1,18 @@
+node_modules/
+.next/
+.env.local
+dist/
+build/
+.DS_Store
+*.log
+.superpowers/sdd/
+.vercel
+.env*
+!.env.example
+
+# playwright
+/test-results/
+/playwright-report/
+
+# TypeScript incremental build cache
+*.tsbuildinfo

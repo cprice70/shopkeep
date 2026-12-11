@@ -1,0 +1,1 @@
+ALTER TABLE "shopify_connections" DROP COLUMN "webhook_secret";
